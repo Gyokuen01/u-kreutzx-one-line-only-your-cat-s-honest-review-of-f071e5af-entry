@@ -1,0 +1,1 @@
+{"description":"One Line Only: Your Cat's Honest Review of You — make.fun entry","engines":{"node":">=22"},"license":"MIT","name":"u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
